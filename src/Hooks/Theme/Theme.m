@@ -1,6 +1,33 @@
 #import "Theme.h"
 #import "../HookHelpers.h"
 
+// X can leave a stale black navigation-bar background behind while a
+// conversation's scroll-edge header is being recomposed. The app palette is
+// authoritative here; a reply view can temporarily report the old traits.
+void BHTRepairLightNavigationBarBackground(UIView* bar) {
+    if (![NSStringFromClass(bar.class) isEqualToString:@"_UIBarBackground"]) return;
+
+    id settingsClass = objc_getClass("TAEColorSettings");
+    id settings = settingsClass ? ((id (*)(id, SEL))objc_msgSend)(settingsClass,
+                                                                  @selector(sharedSettings)) : nil;
+    id paletteInfo = [settings respondsToSelector:@selector(currentColorPalette)]
+                         ? ((id (*)(id, SEL))objc_msgSend)(settings, @selector(currentColorPalette))
+                         : nil;
+    if (!paletteInfo || [paletteInfo isDark]) return;
+
+    UIColor* background = bar.backgroundColor;
+    if (![background isKindOfClass:UIColor.class]) return;
+    UIColor* resolved = [background resolvedColorWithTraitCollection:bar.traitCollection];
+    CGFloat red = 0, green = 0, blue = 0, alpha = 0;
+    if (![resolved getRed:&red green:&green blue:&blue alpha:&alpha] || alpha < 0.98 ||
+        MAX(red, MAX(green, blue)) > 0.08 ||
+        MAX(red, MAX(green, blue)) - MIN(red, MIN(green, blue)) > 0.03) return;
+
+    // Use a concrete light surface so a stale Dark trait on the scrolling
+    // reply controller cannot resolve the replacement back to black.
+    bar.backgroundColor = UIColor.whiteColor;
+}
+
 @interface UIColor (BHTDynamicColorIdentifier)
 - (id)tfn_dynamicColorIdentifier;
 @end
