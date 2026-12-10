@@ -277,10 +277,17 @@
 
 %hook _UIBarBackground
 
+- (void)layoutSubviews {
+    %orig;
+    BHTApplyDimBarBackground(self);
+    BHTRepairLightNavigationBarBackground(self);
+}
+
 - (void)didMoveToWindow {
     %orig;
     if (self.window) {
         BHTApplyDimBarBackground(self);
+        BHTRepairLightNavigationBarBackground(self);
     }
 }
 
