@@ -8,6 +8,7 @@
 static BOOL updatingTabIconColor = NO;
 
 void applySelectedThemeColor(void);
+void BHTRepairLightNavigationBarBackground(UIView* bar);
 
 NSNumber* BHTSelectedThemeColor(void);
 NSInteger BHTNativeThemeOption(NSInteger option);
