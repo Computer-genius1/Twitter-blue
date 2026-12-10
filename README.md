@@ -2,33 +2,33 @@
     <img src="resources/icon_rounded.png" alt="Twitter Bird Icon" width="130" height="130">
 
 
-  # NeoFreeBird
+  # Twitter Blue
   <i>The ultimate way to tweak your Twitter/X experience.</i>
-  Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See [Opening the settings](#opening-the-settings).
+  Open the Twitter Blue settings by holding the Twitter/X icon at the top of the main feed. See [Opening the settings](#opening-the-settings).
 
   ## Twitter Branding
 
   <div>
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_altstore.png" alt="Add to AltStore" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_altstore.png" alt="Add to AltStore" height="40"></a>
     &nbsp;
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=sidestore://source?url=https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_sidestore.png" alt="Add to SideStore" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=sidestore://source?url=https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_sidestore.png" alt="Add to SideStore" height="40"></a>
     &nbsp;
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=feather://source/https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_feather.png" alt="Add to Feather" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=feather://source/https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource.json"><img src="resources/badges/add_to_feather.png" alt="Add to Feather" height="40"></a>
     &nbsp;
-    <a href="https://github.com/NeoFreeBird/app/releases"><img src="resources/badges/download_from_github.png" alt="Download from GitHub" height="40"></a>
+    <a href="https://github.com/Twitter Blue/app/releases"><img src="resources/badges/download_from_github.png" alt="Download from GitHub" height="40"></a>
     &nbsp;
   </div>
 
   ## X Branding
 
   <div>
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_altstore.png" alt="Add to AltStore" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_altstore.png" alt="Add to AltStore" height="40"></a>
     &nbsp;
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=sidestore://source?url=https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_sidestore.png" alt="Add to SideStore" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=sidestore://source?url=https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_sidestore.png" alt="Add to SideStore" height="40"></a>
     &nbsp;
-    <a href="https://intradeus.github.io/http-protocol-redirector?r=feather://source/https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_feather.png" alt="Add to Feather" height="40"></a>
+    <a href="https://intradeus.github.io/http-protocol-redirector?r=feather://source/https://raw.githubusercontent.com/Twitter Blue/app/refs/heads/v7/resources/AltSource-X.json"><img src="resources/badges/add_to_feather.png" alt="Add to Feather" height="40"></a>
     &nbsp;
-    <a href="https://github.com/NeoFreeBird/app/releases"><img src="resources/badges/download_from_github.png" alt="Download from GitHub" height="40"></a>
+    <a href="https://github.com/Twitter Blue/app/releases"><img src="resources/badges/download_from_github.png" alt="Download from GitHub" height="40"></a>
     &nbsp;
   </div>
 </div>
@@ -36,9 +36,9 @@
 
 # Opening the settings
 
-Hold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.
+Hold down the Twitter/X icon at the top of the main feed (the home timeline). The Twitter Blue settings page opens.
 
-There is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.
+There is no Twitter Blue entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.
 
 # Which build do I need?
 
@@ -48,7 +48,7 @@ There is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Pri
 | `.tipa` (TrollStore) | yes | yes | TrollStore |
 | `.deb` | yes | no (intended) | Jailbroken devices |
 
-DEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.
+DEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full Twitter Blue branding.
 
 Which DEB to install:
 - `iphoneos-arm64`: rootless jailbreaks (palera1n default, Dopamine, and similar).
@@ -58,14 +58,14 @@ Installing the wrong one fails with an architecture error in Sileo.
 
 # Troubleshooting
 
-**I cannot find the NeoFreeBird settings.**
+**I cannot find the Twitter Blue settings.**
 Hold down the Twitter/X icon at the top of the main feed. See [Opening the settings](#opening-the-settings).
 
 **I installed the DEB and the app is unchanged.**
 Check that you installed the package matching your jailbreak type (see above), respring, and fully close and reopen Twitter. Then open the settings by holding the icon in the feed. Note that the DEB does not include branding or icons.
 
 **The tweak is `bhtwitter.dylib` in the package.**
-That is expected. NeoFreeBird is built on BHTwitter and some internal file names keep the old name.
+That is expected. Twitter Blue is built on BHTwitter and some internal file names keep the old name.
 
 | | | | |
 |:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
@@ -90,13 +90,13 @@ That is expected. NeoFreeBird is built on BHTwitter and some internal file names
 |<img width="1604" alt="Screenshot 19" src="resources/settings/settings19.png">|<img width="1604" alt="Screenshot 20" src="resources/settings/settings20.png">|<img width="1604" alt="Screenshot 21" src="resources/settings/settings21.png">| 
 
 # Downloading
-Go to the [Releases](https://github.com/NeoFreeBird/app/releases) page to download the latest version of NeoFreeBird. You can also build it yourself by following the instructions below.
+Go to the [Releases](https://github.com/Twitter Blue/app/releases) page to download the latest version of Twitter Blue. You can also build it yourself by following the instructions below.
 
 # Supporting the Project
 
-I welcome all help on NeoFreeBird! Translations, bug fixes, and new features are all welcome. If you do see any issues with the app, feel free to open an issue and follow the templates provided. I also have a Ko-Fi linked in the repo if you wish to support me directly, but by no means is it required! NeoFreeBird will always be open-source and free to use.
+I welcome all help on Twitter Blue! Translations, bug fixes, and new features are all welcome. If you do see any issues with the app, feel free to open an issue and follow the templates provided. I also have a Ko-Fi linked in the repo if you wish to support me directly, but by no means is it required! Twitter Blue will always be open-source and free to use.
 
-# Compiling NeoFreeBird
+# Compiling Twitter Blue
 
 ## Using your computer
 
@@ -115,10 +115,10 @@ I welcome all help on NeoFreeBird! Translations, bug fixes, and new features are
 > ```
 
 2. Install [cyan](https://github.com/asdfzxcvbn/pyzule-rw) if you want sideload or TrollStore builds.
-3. Clone the NeoFreeBird repository:
+3. Clone the Twitter Blue repository:
 
 ```bash
-git clone --recursive https://github.com/NeoFreeBird/app
+git clone --recursive https://github.com/Twitter Blue/app
 cd app
 ```
 
